@@ -6,6 +6,7 @@
   <a href="https://www.youtube.com/@EasySeoAgency"><img src="https://img.shields.io/badge/YouTube-Easy%20SEO%20Agency-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
   <a href="https://www.facebook.com/easyseoagency"><img src="https://img.shields.io/badge/Facebook-easyseoagency-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
   <a href="https://www.instagram.com/easyseoagency"><img src="https://img.shields.io/badge/Instagram-easyseoagency-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://wa.me/17083032642"><img src="https://img.shields.io/badge/WhatsApp-Chat%20Now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 </p>
 
 ---
@@ -64,7 +65,7 @@ I'm a digital marketer from **Bangladesh** with **3+ years of experience** in Am
 
 ## 📫 Let's Work Together
 
-Need help growing your Amazon store or website traffic? Visit **[easyseoagency.com](https://easyseoagency.com)** or message me on [Facebook](https://www.facebook.com/easyseoagency).
+Need help growing your Amazon store or website traffic? Visit **[easyseoagency.com](https://easyseoagency.com)**, message me on [Facebook](https://www.facebook.com/easyseoagency), or chat with me on [WhatsApp](https://wa.me/17083032642).
 
 <p align="center"><i>Thanks for visiting my profile! ⭐</i></p>
 

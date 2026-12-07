@@ -16,17 +16,38 @@ I'm a digital marketer from **Bangladesh** with **3+ years of experience** in Am
 
 - 🛒 Helping Amazon sellers grow with smart PPC campaigns and listing optimization
 - 🔍 Ranking websites on Google with on-page, off-page and technical SEO
+- 📍 Ranking local businesses on Google Maps with GBP optimization and local SEO
+- ⚙️ Fixing Google Business page & website bugs and setting up page automation
 - 📺 Sharing marketing tips on my [YouTube channel](https://www.youtube.com/@EasySeoAgency)
 - 💼 **Open to work** — available for freelance and client projects
 
 ## 🛠️ Services
 
-| Amazon Marketing | SEO | Digital Marketing |
-|---|---|---|
-| Amazon PPC campaign setup & management | Keyword research | Social media marketing |
-| Product listing optimization | On-page & technical SEO | Content strategy |
-| Product research & launch strategy | Link building | YouTube & video marketing |
-| A+ content & keyword indexing | Local SEO & Google Business Profile | Brand growth strategy |
+### 🛒 Amazon Product Marketing
+- Amazon PPC campaign setup & management
+- Product listing optimization & keyword indexing
+- Product research & launch strategy
+- A+ content & brand growth
+
+### 📍 Google Business Profile & Local SEO
+- GBP setup & optimization
+- Google Maps ranking
+- Local SEO & citation building
+- Find and fix bugs & issues on any Google Business page
+
+### 🌐 Website & SEO
+- Find and fix bugs on any website
+- On-page, off-page & technical SEO
+- Keyword research & link building
+- Website setup, fixes & optimization
+
+### ⚙️ Automation & Digital Marketing
+- Business page automation setup
+- Social media marketing
+- Content strategy
+- YouTube & video marketing
+
+> 💡 **Any digital marketing work** — if it helps your business grow online, I can handle it.
 
 ## 🧰 Tools I Use
 
@@ -46,3 +67,4 @@ I'm a digital marketer from **Bangladesh** with **3+ years of experience** in Am
 Need help growing your Amazon store or website traffic? Visit **[easyseoagency.com](https://easyseoagency.com)** or message me on [Facebook](https://www.facebook.com/easyseoagency).
 
 <p align="center"><i>Thanks for visiting my profile! ⭐</i></p>
+
